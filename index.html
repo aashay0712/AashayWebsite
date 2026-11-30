@@ -3,134 +3,691 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aashay's Website</title>
+    <title>Aashay Shah | IT Data Analytics Student</title>
+    <meta name="description" content="Aashay Shah, IT Data Analytics student at NSCC and wildlife photographer. Skills, projects, photos and contact details.">
+    <meta property="og:title" content="Aashay Shah | IT Data Analytics Student">
+    <meta property="og:description" content="Skills, projects, wildlife photos and more from an NSCC IT Data Analytics student.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aashay0712.github.io/Aashay-s-Website/">
+    <meta property="og:image" content="https://aashay0712.github.io/Aashay-s-Website/preview.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <div class="ball"></div>
+    <input type="checkbox" id="theme">
+
+    <a class="to-top" href="#home" aria-label="Back to top">&#9650;</a>
 
     <nav id="desktopMenu">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
+        <a class="brand" href="#home">Aashay Shah</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menuLinks">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="menu-links" id="menuLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#mission">Mission</a>
+            <a href="#journey">Journey</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#photos">Photos</a>
+            <a href="#highlights">Highlights</a>
+            <a href="#contact">Contact</a>
+            <label for="theme" class="theme-toggle"></label>
+        </div>
     </nav>
 
-    <nav id="mobileMenu"></nav>
-
     <section class="hero" id="home">
-        <div class="hero-header">
-            <h1>AASHAY'S</h1>
+        <div class="hero-text">
+            <p class="eyebrow">Portfolio</p>
+            <h1>Aashay Shah</h1>
+            <h2>IT Data Analytics Student</h2>
+            <p class="lead">Welcome to my website. I'm a student at NSCC studying IT Data Analytics, and I also have a passion for wildlife photography.</p>
+            <div class="hero-buttons">
+                <a class="cta" href="#about">Explore my work</a>
+                <a class="cta ghost" href="resume.pdf" download>Download resume</a>
+            </div>
+            <ul class="stats">
+                <li><strong>Year 1</strong>IT Data Analytics</li>
+                <li><strong>7</strong>skills</li>
+                <li><strong>7</strong>certificates</li>
+                <li><strong>6</strong>national parks</li>
+            </ul>
         </div>
-        <h2>IT Data Analytics Student</h2>
-        <a class="cta" href="#contact">Get in touch</a>
     </section>
 
     <section id="about">
+        <p class="eyebrow">Profile</p>
         <h2>About Me</h2>
         <div class="card-row">
-            <div class="card">
+            <div class="card profile">
                 <img class="profile-photo" src="aashay.jpeg" alt="Photo of Aashay">
-                <h3>Myself</h3>
-                <p>Hello welcome to my website. I'm a student at NSCC studying IT Data Analytics. I also have a passion for wildlife photography. I also have experience in Store Management, Retail Team Lead, and Sales.</p>
+                <h3>Aashay Shah</h3>
+                <p>Data analyst in training</p>
+                <p class="pill">IT Data Analytics, Year 1</p>
             </div>
 
-            <div class="card interests">
-                <h3>Interests</h3>
-                <p>-I enjoy playing video games and reading books.</p>
-                <p>-I like to travel and explore new places.</p>
-                <p>-I am into Wildlife Photography hence, I enjoy taking pictures of birds, animals and nature. Click any photo to see the full picture.</p>
-                <div class="interest-photos">
-                    <a href="photo1.html" target="_blank" rel="noopener"><img src="thumbs/Wildlife1.jpg" alt="A photo of sunrise"></a>
-                    <a href="photo2.html" target="_blank" rel="noopener"><img src="thumbs/Wildlife2.jpg" alt="An eye of a pigeon"></a>
-                    <a href="photo3.html" target="_blank" rel="noopener"><img src="thumbs/Wildlife3.jpg" alt="A monkey"></a>
-                    <a href="photo4.html" target="_blank" rel="noopener"><img src="thumbs/Wildlife4.jpg" alt="A muscular Indian Bison"></a>
-                    <a href="photo5.html" target="_blank" rel="noopener"><img src="thumbs/Wildlife5.jpg" alt="A bird with a moustache"></a>
-                    <a href="photo6.html" target="_blank" rel="noopener"><img src="thumbs/Wildlife6.jpg" alt="An old crossing bridge"></a>
-                    <a href="photo7.html" target="_blank" rel="noopener"><img src="thumbs/Wildlife7.jpeg" alt="A peacock dancing"></a>
-                </div>
+            <div class="card wide">
+                <h3>At a glance</h3>
+                <dl>
+                    <dt>School</dt>
+                    <dd>Nova Scotia Community College (NSCC)</dd>
+                    <dt>Program</dt>
+                    <dd>IT Data Analytics, first year</dd>
+                    <dt>Experience</dt>
+                    <dd>Store Management, Retail Team Lead and Sales</dd>
+                    <dt>Passion</dt>
+                    <dd>Wildlife photography: I enjoy taking pictures of birds, animals and nature.</dd>
+                    <dt>Interests</dt>
+                    <dd>I enjoy playing video games and reading books. I like to travel and explore new places.</dd>
+                    <dt>Goal</dt>
+                    <dd>After graduating, I want to work as a data analyst.</dd>
+                </dl>
             </div>
 
             <div class="card">
-                <h3>Goals</h3>
-                <p>After graduating, I want to work as a data analyst.</p>
+                <h3>Currently learning</h3>
+                <ul class="learning">
+                    <li>Windows administration (OSYS 1200)</li>
+                    <li>Web development (WEBD 1000)</li>
+                    <li>Python programming (PROG 1700)</li>
+                    <li>Databases (DBAS 1007)</li>
+                    <li>Networking (NETW 1027)</li>
+                </ul>
             </div>
         </div>
     </section>
 
+    <section id="mission">
+        <p class="eyebrow">Purpose</p>
+        <h2>Mission and Vision</h2>
+        <div class="mv-grid">
+            <article class="mv">
+                <h3>My mission</h3>
+                <p>To turn data and technology into clear answers that help people and organizations make better decisions, and to keep learning something new every term.</p>
+            </article>
+            <article class="mv">
+                <h3>My vision</h3>
+                <p>To graduate from NSCC and work as a data analyst, using the leadership and customer service skills from my past jobs together with my technical skills.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="journey">
+        <p class="eyebrow">Timeline</p>
+        <h2>My Journey</h2>
+        <p class="intro">Where I started, where I am now and where I am heading next.</p>
+        <ol class="timeline">
+            <li class="done">
+                <span class="when">Always</span>
+                <h3>Hobbies that led me here</h3>
+                <p>Video games, books, travel and wildlife photography taught me to be curious and to notice small details.</p>
+            </li>
+            <li class="done">
+                <span class="when">May 2019</span>
+                <h3>Island Sandbox bootcamp</h3>
+                <p>One of 120 applicants selected. For 10 days I learned design thinking and how to create new business ideas.</p>
+            </li>
+            <li class="done">
+                <span class="when">Aug 2021</span>
+                <h3>Store Manager at Booster Juice</h3>
+                <p>I ran daily operations, including scheduling, training, cash management and inventory.</p>
+            </li>
+            <li class="done">
+                <span class="when">Aug 2023</span>
+                <h3>Team Leader at Mountain Warehouse</h3>
+                <p>I tracked inventory and sales and cross-trained in several departments.</p>
+            </li>
+            <li class="done">
+                <span class="when">Jan 2024</span>
+                <h3>Bus Operator at Halifax Transit</h3>
+                <p>I completed safety inspections and followed transit regulations.</p>
+            </li>
+            <li class="done">
+                <span class="when">Apr 2025</span>
+                <h3>Games Facilitator at Activate Games</h3>
+                <p>I worked with team leads to fix technical issues and keep game systems running.</p>
+            </li>
+            <li class="done">
+                <span class="when">Education</span>
+                <h3>Started IT Data Analytics at NSCC</h3>
+                <p>I joined the program to learn how to work with data and technology.</p>
+            </li>
+            <li class="now">
+                <span class="when">In progress</span>
+                <h3>Learning the basics</h3>
+                <p>Five courses this term: Windows administration, web development, Python, databases and networking.</p>
+            </li>
+            <li class="now">
+                <span class="when">In progress</span>
+                <h3>Earning certificates</h3>
+                <p>Seven so far, in networking, Figma, interaction design and workplace safety.</p>
+            </li>
+            <li class="now">
+                <span class="when">In progress</span>
+                <h3>Building real projects</h3>
+                <p>RePlate NS for a hackathon and a Python Spotify app for PROG 1700. Details are in the Projects section.</p>
+            </li>
+            <li class="next">
+                <span class="when">Next</span>
+                <h3>Deepen my skills</h3>
+                <p>Go deeper into SQL, Python, C++, networking and security.</p>
+            </li>
+            <li class="next">
+                <span class="when">Goal</span>
+                <h3>Become a data analyst</h3>
+                <p>Use data to help people and organizations make better decisions.</p>
+            </li>
+        </ol>
+    </section>
+
     <section id="skills">
+        <p class="eyebrow">Expertise</p>
         <h2>Skills</h2>
-        <p>These are the IT skills I am building through my studies at NSCC.</p>
+        <p class="intro">These are the IT skills I am building through my studies at NSCC. Every skill is at beginner level for now. Each one shows where I use it, what I have done and what I want to learn next.</p>
         <div class="skills-grid">
-            <div class="skill">
-                <svg class="skill-icon icon-python" viewBox="0 0 64 64" role="img" aria-label="Python icon">
-                    <rect class="bg" width="64" height="64" rx="12"/>
-                    <text x="32" y="42">Py</text>
-                </svg>
-                <p>Python</p>
+            <article class="skill">
+                <div class="skill-head">
+                    <svg class="skill-icon icon-python" viewBox="0 0 64 64" role="img" aria-label="Python icon">
+                        <rect class="bg" width="64" height="64" rx="12"/>
+                        <text x="32" y="42">Py</text>
+                    </svg>
+                    <h3>Python</h3>
+                </div>
+                <p class="pill">Beginner</p>
+                <dl>
+                    <dt>Where I use it</dt>
+                    <dd>PROG 1700 at NSCC</dd>
+                    <dt>What I have done</dt>
+                    <dd>Learning the basics of the language in my course.</dd>
+                    <dt>Next</dt>
+                    <dd>Functions, files and working with data.</dd>
+                </dl>
+                <a class="more" href="#m-python">See details</a>
+            </article>
+
+            <article class="skill">
+                <div class="skill-head">
+                    <svg class="skill-icon icon-networking" viewBox="0 0 64 64" role="img" aria-label="Networking and security icon">
+                        <rect class="bg" width="64" height="64" rx="12"/>
+                        <line class="net-line line1" x1="32" y1="32" x2="16" y2="18" pathLength="1"/>
+                        <line class="net-line line2" x1="32" y1="32" x2="48" y2="18" pathLength="1"/>
+                        <line class="net-line line3" x1="32" y1="32" x2="32" y2="50" pathLength="1"/>
+                        <circle class="net-dot dot-center" cx="32" cy="32" r="7"/>
+                        <circle class="net-dot dot1" cx="16" cy="18" r="5"/>
+                        <circle class="net-dot dot2" cx="48" cy="18" r="5"/>
+                        <circle class="net-dot dot3" cx="32" cy="50" r="5"/>
+                    </svg>
+                    <h3>Networking and Security</h3>
+                </div>
+                <p class="pill">Beginner</p>
+                <dl>
+                    <dt>Where I use it</dt>
+                    <dd>NETW 1027 and LinkedIn Learning</dd>
+                    <dt>What I have done</dt>
+                    <dd>Completed four LinkedIn Learning courses: Networking Basics, IP Addressing, Fundamentals of Cisco Networking, and Switching and Routing.</dd>
+                    <dt>Next</dt>
+                    <dd>Hands-on labs and security basics.</dd>
+                </dl>
+                <a class="more" href="#m-networking">See details</a>
+            </article>
+
+            <article class="skill">
+                <div class="skill-head">
+                    <svg class="skill-icon icon-html" viewBox="0 0 64 64" role="img" aria-label="HTML icon">
+                        <rect class="bg" width="64" height="64" rx="12"/>
+                        <text class="tag-lt" x="16" y="43">&lt;</text>
+                        <text class="tag-gt" x="48" y="43">&gt;</text>
+                        <text class="tag-slash" x="32" y="43">/</text>
+                    </svg>
+                    <h3>HTML and CSS</h3>
+                </div>
+                <p class="pill">Beginner</p>
+                <dl>
+                    <dt>Where I use it</dt>
+                    <dd>WEBD 1000 and this website</dd>
+                    <dt>What I have done</dt>
+                    <dd>Built this website with flexbox, grid, media queries, CSS animations and a little JavaScript.</dd>
+                    <dt>Next</dt>
+                    <dd>Accessibility and more advanced layouts.</dd>
+                </dl>
+                <a class="more" href="#m-html">See details</a>
+            </article>
+
+            <article class="skill">
+                <div class="skill-head">
+                    <svg class="skill-icon icon-cpp" viewBox="0 0 64 64" role="img" aria-label="C plus plus icon">
+                        <rect class="bg" width="64" height="64" rx="12"/>
+                        <text class="cpp-c" x="17" y="42">C</text>
+                        <text class="cpp-plus1" x="36" y="38">+</text>
+                        <text class="cpp-plus2" x="50" y="38">+</text>
+                    </svg>
+                    <h3>C++</h3>
+                </div>
+                <p class="pill">Beginner</p>
+                <dl>
+                    <dt>Where I use it</dt>
+                    <dd>Practice alongside my IT courses</dd>
+                    <dt>What I have done</dt>
+                    <dd>Started learning the basics of the language.</dd>
+                    <dt>Next</dt>
+                    <dd>Variables, loops and functions.</dd>
+                </dl>
+                <a class="more" href="#m-cpp">See details</a>
+            </article>
+
+            <article class="skill">
+                <div class="skill-head">
+                    <svg class="skill-icon icon-troubleshooting" viewBox="0 0 64 64" role="img" aria-label="Troubleshooting icon">
+                        <rect class="bg" width="64" height="64" rx="12"/>
+                        <g class="lens-group">
+                            <circle class="lens" cx="28" cy="28" r="12"/>
+                            <circle class="lens-dot" cx="28" cy="28" r="4"/>
+                            <line class="handle" x1="37" y1="37" x2="50" y2="50"/>
+                        </g>
+                    </svg>
+                    <h3>Troubleshooting</h3>
+                </div>
+                <p class="pill">Beginner</p>
+                <dl>
+                    <dt>Where I use it</dt>
+                    <dd>Activate Games and my IT courses</dd>
+                    <dt>What I have done</dt>
+                    <dd>Worked with team leads to fix technical issues and keep game systems running.</dd>
+                    <dt>Next</dt>
+                    <dd>Real-world IT support situations.</dd>
+                </dl>
+                <a class="more" href="#m-troubleshooting">See details</a>
+            </article>
+
+            <article class="skill">
+                <div class="skill-head">
+                    <svg class="skill-icon icon-sql" viewBox="0 0 64 64" role="img" aria-label="SQL icon">
+                        <rect class="bg" width="64" height="64" rx="12"/>
+                        <text x="17" y="39">S</text>
+                        <text x="32" y="39">Q</text>
+                        <text x="47" y="39">L</text>
+                    </svg>
+                    <h3>SQL</h3>
+                </div>
+                <p class="pill">Beginner</p>
+                <dl>
+                    <dt>Where I use it</dt>
+                    <dd>DBAS 1007 at NSCC</dd>
+                    <dt>What I have done</dt>
+                    <dd>Started learning how to ask questions of a database.</dd>
+                    <dt>Next</dt>
+                    <dd>Filtering, joins and reports.</dd>
+                </dl>
+                <a class="more" href="#m-sql">See details</a>
+            </article>
+
+            <article class="skill">
+                <div class="skill-head">
+                    <svg class="skill-icon icon-windows" viewBox="0 0 64 64" role="img" aria-label="Windows administration icon">
+                        <rect class="bg" width="64" height="64" rx="12"/>
+                        <rect class="win win-bl" x="15" y="34" width="15" height="15"/>
+                        <rect class="win win-br" x="34" y="34" width="15" height="15"/>
+                        <rect class="win win-tl" x="15" y="15" width="15" height="15"/>
+                        <rect class="win win-tr" x="34" y="15" width="15" height="15"/>
+                    </svg>
+                    <h3>Windows Administration</h3>
+                </div>
+                <p class="pill">Beginner</p>
+                <dl>
+                    <dt>Where I use it</dt>
+                    <dd>OSYS 1200, Intro to Windows Administration</dd>
+                    <dt>What I have done</dt>
+                    <dd>Learning to manage users, settings and systems on Windows.</dd>
+                    <dt>Next</dt>
+                    <dd>Deeper server and network administration.</dd>
+                </dl>
+                <a class="more" href="#m-windows">See details</a>
+            </article>
+
+        </div>
+    </section>
+
+    <section id="projects">
+        <p class="eyebrow">Work</p>
+        <h2>Projects</h2>
+        <p class="intro">Two projects I am working on this term: a team hackathon idea and my Python final project.</p>
+        <div class="cards-grid">
+            <article class="project">
+                <p class="pill">Hackathon</p>
+                <h3>RePlate NS</h3>
+                <p class="company">Cognizant BrAInstorm Challenge, sustainability track</p>
+                <p>A surplus food rescue idea for Halifax. Restaurants with extra food are matched with nearby shelters, so good food is eaten instead of thrown out. Our plan uses four AI agents: photo-based intake, a safety check, shelter routing, and a backup plan with impact tracking.</p>
+                <p>Built with my team, ANA's Ark: Aryan Kapoor, Nitya Negi and me.</p>
+                <ul class="chips">
+                    <li>Team project</li>
+                    <li>Sustainability</li>
+                    <li>Agentic AI</li>
+                </ul>
+            </article>
+            <article class="project">
+                <p class="pill">In progress</p>
+                <h3>Spotify Listening App</h3>
+                <p class="company">PROG 1700 final project</p>
+                <p>A Python console app that reads my own 2025 Spotify listening history from a CSV file (almost 11,000 plays). I can search by artist, song or month, and it builds playlists from my most-played songs and top singers.</p>
+                <ul class="chips">
+                    <li>Python</li>
+                    <li>CSV files</li>
+                    <li>PROG 1700</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <section id="experience">
+        <p class="eyebrow">Career</p>
+        <h2>Work Experience</h2>
+        <p class="intro">My work history, newest first. These roles taught me leadership, customer service, safety and problem solving.</p>
+        <div class="cards-grid">
+            <article class="card job">
+                <p class="dates">October 2025 to Present</p>
+                <h3>Team Member</h3>
+                <p class="company">Sunglass Hut (Bass Pro Shops)</p>
+                <ul class="bullets">
+                    <li>Handle cash and POS transactions accurately while following company procedures and compliance standards.</li>
+                    <li>Meet sales targets through needs-based recommendations and strong product knowledge.</li>
+                </ul>
+            </article>
+            <article class="card job">
+                <p class="dates">April 2025 to February 2026</p>
+                <h3>Games Facilitator</h3>
+                <p class="company">Activate Games</p>
+                <ul class="bullets">
+                    <li>Troubleshot technical issues with team leads to minimize downtime and keep game systems running.</li>
+                    <li>Managed check-in and transactions, performed minor hands-on repairs, and maintained a safe, organized facility.</li>
+                </ul>
+            </article>
+            <article class="card job">
+                <p class="dates">January 2024 to September 2024</p>
+                <h3>Bus Operator</h3>
+                <p class="company">Halifax Transit</p>
+                <ul class="bullets">
+                    <li>Completed pre-trip and post-trip inspections to confirm vehicle safety.</li>
+                    <li>Followed federal, provincial and municipal regulations and kept a strong attendance and punctuality record.</li>
+                </ul>
+            </article>
+            <article class="card job">
+                <p class="dates">August 2023 to April 2025</p>
+                <h3>Team Leader</h3>
+                <p class="company">Mountain Warehouse</p>
+                <ul class="bullets">
+                    <li>Tracked inventory and sales performance in the Toys department and resolved replenishment issues with the distribution centre.</li>
+                    <li>Cross-trained in Hardlines, Flow Team, Backroom, Electronics and Cashier; promoted a safety culture and handled store cash bank operations.</li>
+                </ul>
+            </article>
+            <article class="card job">
+                <p class="dates">August 2021 to May 2023</p>
+                <h3>Store Manager</h3>
+                <p class="company">Booster Juice</p>
+                <ul class="bullets">
+                    <li>Ran daily operations, including staff scheduling and training, cash management and inventory.</li>
+                    <li>Ensured compliance with company policies and health and safety standards.</li>
+                </ul>
+            </article>
+            <article class="card job">
+                <p class="dates">May 2019 (10 days)</p>
+                <h3>Island Sandbox Team Member</h3>
+                <p class="company">Island Sandbox (Nova Scotia Sandbox), internship bootcamp</p>
+                <ul class="bullets">
+                    <li>One of 120 applicants selected for this 10-day bootcamp on creating new business ideas.</li>
+                    <li>Learned design thinking step by step and used it to develop creative solutions to problems.</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <section id="education">
+        <p class="eyebrow">Learning</p>
+        <h2>Education and Certifications</h2>
+        <div class="card-row">
+            <div class="card">
+                <h3>Nova Scotia Community College</h3>
+                <p>IT Data Analytics program, first year.</p>
             </div>
-            <div class="skill">
-                <svg class="skill-icon icon-networking" viewBox="0 0 64 64" role="img" aria-label="Networking and security icon">
-                    <rect class="bg" width="64" height="64" rx="12"/>
-                    <line class="net-line line1" x1="32" y1="32" x2="16" y2="18" pathLength="1"/>
-                    <line class="net-line line2" x1="32" y1="32" x2="48" y2="18" pathLength="1"/>
-                    <line class="net-line line3" x1="32" y1="32" x2="32" y2="50" pathLength="1"/>
-                    <circle class="net-dot dot-center" cx="32" cy="32" r="7"/>
-                    <circle class="net-dot dot1" cx="16" cy="18" r="5"/>
-                    <circle class="net-dot dot2" cx="48" cy="18" r="5"/>
-                    <circle class="net-dot dot3" cx="32" cy="50" r="5"/>
-                </svg>
-                <p>Networking and Security</p>
+            <div class="card wide">
+                <h3>Courses I am taking</h3>
+                <dl>
+                    <dt>OSYS 1200</dt>
+                    <dd>Intro to Windows Administration</dd>
+                    <dt>WEBD 1000</dt>
+                    <dd>Web development</dd>
+                    <dt>PROG 1700</dt>
+                    <dd>Python programming</dd>
+                    <dt>DBAS 1007</dt>
+                    <dd>Databases</dd>
+                    <dt>NETW 1027</dt>
+                    <dd>Networking</dd>
+                </dl>
             </div>
-            <div class="skill">
-                <svg class="skill-icon icon-html" viewBox="0 0 64 64" role="img" aria-label="HTML icon">
-                    <rect class="bg" width="64" height="64" rx="12"/>
-                    <text class="tag-lt" x="16" y="43">&lt;</text>
-                    <text class="tag-gt" x="48" y="43">&gt;</text>
-                    <text class="tag-slash" x="32" y="43">/</text>
-                </svg>
-                <p>HTML</p>
+        </div>
+        <h3 class="subhead">Certifications</h3>
+        <p class="intro">Seven certificates so far. Click "View certificate" to open each one.</p>
+        <div class="cards-grid">
+            <article class="card cert">
+                <p class="dates">Nov 13, 2026</p>
+                <h3>Figma Essential Training</h3>
+                <p class="company">LinkedIn Learning</p>
+                <p>1 hour 37 minutes</p>
+                <ul class="chips">
+                    <li>Figma (Software)</li>
+                </ul>
+                <a class="more" href="certificates/figma-essential.jpg" target="_blank" rel="noopener">View certificate</a>
+            </article>
+            <article class="card cert">
+                <p class="dates">Oct 23, 2026</p>
+                <h3>Interaction Design: Dashboards and Visualization</h3>
+                <p class="company">LinkedIn Learning</p>
+                <p>43 minutes</p>
+                <ul class="chips">
+                    <li>Interaction Design</li>
+                </ul>
+                <a class="more" href="certificates/interaction-design.jpg" target="_blank" rel="noopener">View certificate</a>
+            </article>
+            <article class="card cert">
+                <p class="dates">Oct 23, 2026</p>
+                <h3>Networking Foundations: IP Addressing</h3>
+                <p class="company">LinkedIn Learning</p>
+                <p>1 hour 32 minutes</p>
+                <ul class="chips">
+                    <li>IP Addressing</li>
+                </ul>
+                <a class="more" href="certificates/ip-addressing.jpg" target="_blank" rel="noopener">View certificate</a>
+            </article>
+            <article class="card cert">
+                <p class="dates">Oct 22, 2026</p>
+                <h3>Cisco Networking Foundations: Switching and Routing</h3>
+                <p class="company">LinkedIn Learning</p>
+                <p>1 hour 50 minutes</p>
+                <ul class="chips">
+                    <li>Network Switches</li>
+                    <li>Cisco Networking</li>
+                    <li>Routing Protocols</li>
+                </ul>
+                <a class="more" href="certificates/cisco-switching-routing.jpg" target="_blank" rel="noopener">View certificate</a>
+            </article>
+            <article class="card cert">
+                <p class="dates">Oct 5, 2026</p>
+                <h3>Cisco Networking Foundations: Fundamentals of Cisco Networking</h3>
+                <p class="company">LinkedIn Learning</p>
+                <p>2 hours 3 minutes</p>
+                <ul class="chips">
+                    <li>Cisco Networking</li>
+                </ul>
+                <a class="more" href="certificates/cisco-fundamentals.jpg" target="_blank" rel="noopener">View certificate</a>
+            </article>
+            <article class="card cert">
+                <p class="dates">Sep 22, 2026</p>
+                <h3>Networking Foundations: Networking Basics</h3>
+                <p class="company">LinkedIn Learning</p>
+                <p>1 hour 49 minutes</p>
+                <ul class="chips">
+                    <li>Network Administration</li>
+                </ul>
+                <a class="more" href="certificates/networking-basics.jpg" target="_blank" rel="noopener">View certificate</a>
+            </article>
+            <article class="card cert">
+                <p class="dates">Sep 9, 2026</p>
+                <h3>SAFE1000: Introduction to Workplace Hazardous Materials Information Systems (WHMIS)</h3>
+                <p class="company">Nova Scotia Community College</p>
+                <p>Course completion</p>
+                <ul class="chips">
+                    <li>Workplace safety</li>
+                </ul>
+                <a class="more" href="certificates/whmis.pdf" target="_blank" rel="noopener">View certificate</a>
+            </article>
+        </div>
+    </section>
+
+    <section id="photos">
+        <p class="eyebrow">Photography</p>
+        <h2>Wildlife Photo Gallery</h2>
+        <p class="intro">Pick a group to filter the photos. Hover over a photo to see where I took it, and click it to see the full picture. Click the full picture again to close it.</p>
+        <div class="filter">
+            <input type="radio" name="group" id="f-all" checked>
+            <input type="radio" name="group" id="f-bird">
+            <input type="radio" name="group" id="f-mammal">
+            <input type="radio" name="group" id="f-land">
+            <div class="tabs">
+                <label for="f-all">All</label>
+                <label for="f-bird">Birds</label>
+                <label for="f-mammal">Mammals</label>
+                <label for="f-land">Landscapes</label>
             </div>
-            <div class="skill">
-                <svg class="skill-icon icon-troubleshooting" viewBox="0 0 64 64" role="img" aria-label="Troubleshooting icon">
-                    <rect class="bg" width="64" height="64" rx="12"/>
-                    <g class="lens-group">
-                        <circle class="lens" cx="28" cy="28" r="12"/>
-                        <circle class="lens-dot" cx="28" cy="28" r="4"/>
-                        <line class="handle" x1="37" y1="37" x2="50" y2="50"/>
-                    </g>
-                </svg>
-                <p>Troubleshooting</p>
+            <div class="gallery">
+                <figure class="flip land">
+                    <div class="flip-inner">
+                        <a class="face front" href="Wildlife1.jpg" data-full="Wildlife1.jpg" data-title="Sunrise, Jim Corbett National Park">
+                            <img src="thumbs/Wildlife1.jpg" alt="A photo of sunrise">
+                            <span class="cap">Sunrise</span>
+                        </a>
+                        <div class="face back">
+                            <h4>Sunrise</h4>
+                            <p class="kind">Landscape</p>
+                            <p class="where">Taken at Jim Corbett National Park</p>
+                            <a href="Wildlife1.jpg" data-full="Wildlife1.jpg" data-title="Sunrise, Jim Corbett National Park">View full screen</a>
+                        </div>
+                    </div>
+                </figure>
+                <figure class="flip bird">
+                    <div class="flip-inner">
+                        <a class="face front" href="Wildlife2.jpg" data-full="Wildlife2.jpg" data-title="Eye of a pigeon, taken at my apartment">
+                            <img src="thumbs/Wildlife2.jpg" alt="An eye of a pigeon">
+                            <span class="cap">Eye of a pigeon</span>
+                        </a>
+                        <div class="face back">
+                            <h4>Eye of a pigeon</h4>
+                            <p class="kind">Bird</p>
+                            <p class="where">Taken at my apartment</p>
+                            <a href="Wildlife2.jpg" data-full="Wildlife2.jpg" data-title="Eye of a pigeon, taken at my apartment">View full screen</a>
+                        </div>
+                    </div>
+                </figure>
+                <figure class="flip mammal">
+                    <div class="flip-inner">
+                        <a class="face front" href="Wildlife3.jpg" data-full="Wildlife3.jpg" data-title="Monkey, Bandipur National Park">
+                            <img src="thumbs/Wildlife3.jpg" alt="A monkey">
+                            <span class="cap">Monkey</span>
+                        </a>
+                        <div class="face back">
+                            <h4>Monkey</h4>
+                            <p class="kind">Mammal</p>
+                            <p class="where">Taken at Bandipur National Park</p>
+                            <a href="Wildlife3.jpg" data-full="Wildlife3.jpg" data-title="Monkey, Bandipur National Park">View full screen</a>
+                        </div>
+                    </div>
+                </figure>
+                <figure class="flip mammal">
+                    <div class="flip-inner">
+                        <a class="face front" href="Wildlife4.jpg" data-full="Wildlife4.jpg" data-title="Indian bison, Tadoba National Park">
+                            <img src="thumbs/Wildlife4.jpg" alt="A muscular Indian Bison">
+                            <span class="cap">Indian bison</span>
+                        </a>
+                        <div class="face back">
+                            <h4>Indian bison</h4>
+                            <p class="kind">Mammal</p>
+                            <p class="where">Taken at Tadoba National Park</p>
+                            <a href="Wildlife4.jpg" data-full="Wildlife4.jpg" data-title="Indian bison, Tadoba National Park">View full screen</a>
+                        </div>
+                    </div>
+                </figure>
+                <figure class="flip bird">
+                    <div class="flip-inner">
+                        <a class="face front" href="Wildlife5.jpg" data-full="Wildlife5.jpg" data-title="Bird with a moustache, Bandhavgarh National Park">
+                            <img src="thumbs/Wildlife5.jpg" alt="A bird with a moustache">
+                            <span class="cap">Bird with a moustache</span>
+                        </a>
+                        <div class="face back">
+                            <h4>Bird with a moustache</h4>
+                            <p class="kind">Bird</p>
+                            <p class="where">Taken at Bandhavgarh National Park</p>
+                            <a href="Wildlife5.jpg" data-full="Wildlife5.jpg" data-title="Bird with a moustache, Bandhavgarh National Park">View full screen</a>
+                        </div>
+                    </div>
+                </figure>
+                <figure class="flip land">
+                    <div class="flip-inner">
+                        <a class="face front" href="Wildlife6.jpg" data-full="Wildlife6.jpg" data-title="Old crossing bridge, Bhadra National Park">
+                            <img src="thumbs/Wildlife6.jpg" alt="An old crossing bridge">
+                            <span class="cap">Old crossing bridge</span>
+                        </a>
+                        <div class="face back">
+                            <h4>Old crossing bridge</h4>
+                            <p class="kind">Landscape</p>
+                            <p class="where">Taken at Bhadra National Park</p>
+                            <a href="Wildlife6.jpg" data-full="Wildlife6.jpg" data-title="Old crossing bridge, Bhadra National Park">View full screen</a>
+                        </div>
+                    </div>
+                </figure>
+                <figure class="flip bird">
+                    <div class="flip-inner">
+                        <a class="face front" href="Wildlife7.jpeg" data-full="Wildlife7.jpeg" data-title="Peacock dancing, Kanha National Park">
+                            <img src="thumbs/Wildlife7.jpeg" alt="A peacock dancing">
+                            <span class="cap">Peacock dancing</span>
+                        </a>
+                        <div class="face back">
+                            <h4>Peacock dancing</h4>
+                            <p class="kind">Bird</p>
+                            <p class="where">Taken at Kanha National Park</p>
+                            <a href="Wildlife7.jpeg" data-full="Wildlife7.jpeg" data-title="Peacock dancing, Kanha National Park">View full screen</a>
+                        </div>
+                    </div>
+                </figure>
             </div>
-            <div class="skill">
-                <svg class="skill-icon icon-sql" viewBox="0 0 64 64" role="img" aria-label="SQL icon">
-                    <rect class="bg" width="64" height="64" rx="12"/>
-                    <text class="sql-letter" x="17" y="39">S</text>
-                    <text class="sql-letter" x="32" y="39">Q</text>
-                    <text class="sql-letter" x="47" y="39">L</text>
-                </svg>
-                <p>SQL</p>
-            </div>
-            <div class="skill">
-                <svg class="skill-icon icon-windows" viewBox="0 0 64 64" role="img" aria-label="Windows administration icon">
-                    <rect class="bg" width="64" height="64" rx="12"/>
-                    <rect class="win win-bl" x="15" y="34" width="15" height="15"/>
-                    <rect class="win win-br" x="34" y="34" width="15" height="15"/>
-                    <rect class="win win-tl" x="15" y="15" width="15" height="15"/>
-                    <rect class="win win-tr" x="34" y="15" width="15" height="15"/>
-                </svg>
-                <p>Windows Administration</p>
-            </div>
+        </div>
+    </section>
+
+    <section id="highlights">
+        <p class="eyebrow">Highlights</p>
+        <h2>Career Highlights</h2>
+        <p class="intro">A few things I am proud of so far.</p>
+        <div class="highlights">
+            <div class="highlight"><strong>Published my first website</strong><small>Built with HTML, CSS and JavaScript</small></div>
+            <div class="highlight"><strong>Wildlife photographer</strong><small>7 photos from 6 national parks</small></div>
+            <div class="highlight"><strong>Seven certificates</strong><small>Networking, Figma, design and safety</small></div>
+            <div class="highlight"><strong>Store Manager</strong><small>Ran a Booster Juice store</small></div>
+            <div class="highlight"><strong>Team Leader</strong><small>Led a team at Mountain Warehouse</small></div>
+            <div class="highlight"><strong>Safety trained</strong><small>Completed WHMIS training</small></div>
         </div>
     </section>
 
     <section id="contact">
-        <h2>Contact</h2>
-        <p>Connect with me on LinkedIn, call me, or send me an email.</p>
+        <p class="eyebrow">Contact</p>
+        <h2>Get in Touch</h2>
+        <p class="intro">Connect with me on LinkedIn, call me, or send me an email.</p>
         <div class="contact-links">
             <a class="contact-item" href="https://www.linkedin.com/in/aashay-shah-7b4543163" target="_blank" rel="noopener">
                 <img src="linkedin.png" alt="LinkedIn icon">
@@ -150,10 +707,133 @@
                 <span>Email</span>
             </a>
         </div>
+        <a class="cta" href="resume.pdf" download>Download my resume</a>
     </section>
 
-    <footer>
-        <p>&copy; Aashay Shah | NSCC | 2026</p>
+    <div class="modal" id="m-python">
+        <a class="backdrop" href="#skills" aria-label="Close"></a>
+        <div class="modal-box">
+            <h3>Python</h3>
+            <h4>What I have built with it</h4>
+            <p>Nothing yet. I am learning the basics.</p>
+            <h4>What I am practising</h4>
+            <p>Exercises and small programs in PROG 1700.</p>
+            <h4>My goal</h4>
+            <p>Use Python to clean and analyse data.</p>
+            <a class="close" href="#skills">Close</a>
+        </div>
+    </div>
 
+    <div class="modal" id="m-networking">
+        <a class="backdrop" href="#skills" aria-label="Close"></a>
+        <div class="modal-box">
+            <h3>Networking and Security</h3>
+            <h4>What I have built with it</h4>
+            <p>Four LinkedIn Learning courses on networking, from the basics to Cisco switching and routing.</p>
+            <h4>What I am practising</h4>
+            <p>IP addressing, switches and routing protocols.</p>
+            <h4>My goal</h4>
+            <p>Hands-on labs and security basics.</p>
+            <a class="close" href="#skills">Close</a>
+        </div>
+    </div>
+
+    <div class="modal" id="m-html">
+        <a class="backdrop" href="#skills" aria-label="Close"></a>
+        <div class="modal-box">
+            <h3>HTML and CSS</h3>
+            <h4>What I have built with it</h4>
+            <p>This website, including the photo gallery with flip cards and lightbox, and the skill animations.</p>
+            <h4>What I am practising</h4>
+            <p>Layouts and animations in WEBD 1000.</p>
+            <h4>My goal</h4>
+            <p>Accessible pages that work on every screen.</p>
+            <a class="close" href="#skills">Close</a>
+        </div>
+    </div>
+
+    <div class="modal" id="m-cpp">
+        <a class="backdrop" href="#skills" aria-label="Close"></a>
+        <div class="modal-box">
+            <h3>C++</h3>
+            <h4>What I have built with it</h4>
+            <p>Nothing yet.</p>
+            <h4>What I am practising</h4>
+            <p>The basics of the language.</p>
+            <h4>My goal</h4>
+            <p>Variables, loops and functions.</p>
+            <a class="close" href="#skills">Close</a>
+        </div>
+    </div>
+
+    <div class="modal" id="m-troubleshooting">
+        <a class="backdrop" href="#skills" aria-label="Close"></a>
+        <div class="modal-box">
+            <h3>Troubleshooting</h3>
+            <h4>What I have built with it</h4>
+            <p>At Activate Games, I helped keep game systems running by fixing technical issues with team leads.</p>
+            <h4>What I am practising</h4>
+            <p>Finding the cause of a problem one step at a time.</p>
+            <h4>My goal</h4>
+            <p>Real-world IT support situations.</p>
+            <a class="close" href="#skills">Close</a>
+        </div>
+    </div>
+
+    <div class="modal" id="m-sql">
+        <a class="backdrop" href="#skills" aria-label="Close"></a>
+        <div class="modal-box">
+            <h3>SQL</h3>
+            <h4>What I have built with it</h4>
+            <p>Nothing yet.</p>
+            <h4>What I am practising</h4>
+            <p>Asking simple questions of a database in DBAS 1007.</p>
+            <h4>My goal</h4>
+            <p>Filtering, joins and reports.</p>
+            <a class="close" href="#skills">Close</a>
+        </div>
+    </div>
+
+    <div class="modal" id="m-windows">
+        <a class="backdrop" href="#skills" aria-label="Close"></a>
+        <div class="modal-box">
+            <h3>Windows Administration</h3>
+            <h4>What I have built with it</h4>
+            <p>Coursework tasks in OSYS 1200.</p>
+            <h4>What I am practising</h4>
+            <p>Managing users, settings and systems.</p>
+            <h4>My goal</h4>
+            <p>Deeper server and network administration.</p>
+            <a class="close" href="#skills">Close</a>
+        </div>
+    </div>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <figure>
+            <img src="" alt="">
+            <figcaption></figcaption>
+        </figure>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-about">
+                <p class="footer-brand">Aashay Shah</p>
+                <p>IT Data Analytics student at NSCC and wildlife photographer.</p>
+            </div>
+            <nav class="footer-menu" aria-label="Footer menu">
+                <h4>Quick links</h4>
+                <ul>
+                    <li><a href="https://www.linkedin.com/in/aashay-shah-7b4543163" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="mailto:aashayrshah25@gmail.com">Email me</a></li>
+                    <li><a href="resume.pdf" download>Download resume</a></li>
+                    <li><a href="#home">Back to top</a></li>
+                </ul>
+            </nav>
+        </div>
+        <p class="copyright">&copy; Aashay Shah | NSCC | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

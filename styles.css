@@ -58,7 +58,7 @@ section:not(.hero) > h2 { font-family: var(--px); font-size: 2.4rem; font-weight
 
 section:not(.hero) > h2::after { content: ""; display: block; width: 48px; height: 4px; border-radius: 4px; background: var(--pink); margin-top: 14px; }
 
-.eyebrow, .when, .dates, .pill, .kind {
+.eyebrow, .dates, .pill, .kind {
     font-family: var(--lb);
     font-size: .75rem;
     font-weight: 700;
@@ -223,7 +223,7 @@ section.hero {
 
 .card, .skill, .project, .modal-box { padding: 26px; }
 
-.card h3, .project h3, .skill h3, .timeline h3, .modal-box h3 { margin: 0 0 8px; font-size: 1.25rem; }
+.card h3, .project h3, .skill h3, .modal-box h3 { margin: 0 0 8px; font-size: 1.25rem; }
 
 .card p, .project p { margin: 0 0 8px; }
 
@@ -258,32 +258,11 @@ section.hero {
 
 .mv p { margin: 0; font-size: 1.05rem; }
 
-.timeline { list-style: none; margin: 0; padding: 0 0 0 34px; border-left: 2px solid var(--line); }
+.steps { display: grid; grid-template-columns: 1fr; gap: 25px; }
 
-.timeline li { position: relative; margin-bottom: 28px; }
+.step { background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--pink); border-radius: 14px; box-shadow: var(--shadow); padding: 26px; }
 
-.timeline li::before {
-    content: "";
-    position: absolute;
-    left: -42px;
-    top: 4px;
-    width: 14px;
-    height: 14px;
-    box-sizing: border-box;
-    border-radius: 50%;
-    border: 2px solid var(--cyan);
-    background: var(--cyan);
-}
-
-.timeline .now::before { background: var(--pink); border-color: var(--pink); box-shadow: 0 0 0 5px rgba(232, 136, 58, .25); }
-
-.timeline .next::before { background: var(--bg); border-color: var(--muted); }
-
-.when { color: var(--gold); }
-
-.timeline h3 { margin: 4px 0; }
-
-.timeline p { margin: 0; }
+.step h3 { margin: 6px 0 12px; font-size: 1.25rem; }
 
 .skills-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
 
@@ -579,10 +558,6 @@ footer { background: var(--deep); color: #ffd9b3; padding: 50px 20px 24px; }
 
     .flip { height: 170px; }
 
-    .timeline { padding-left: 26px; }
-
-    .timeline li::before { left: -34px; }
-
     .contact-links { flex-direction: column; align-items: stretch; }
 
     .contact-item { padding: 16px; }
@@ -602,6 +577,8 @@ footer { background: var(--deep); color: #ffd9b3; padding: 50px 20px 24px; }
     .skills-grid { grid-template-columns: repeat(2, 1fr); }
 
     .mv-grid { grid-template-columns: 1fr 1fr; }
+
+    .steps { grid-template-columns: repeat(3, 1fr); }
 
     .footer-inner { flex-direction: row; justify-content: space-between; }
 }
@@ -636,6 +613,8 @@ footer { background: var(--deep); color: #ffd9b3; padding: 50px 20px 24px; }
     .skills-grid { grid-template-columns: repeat(4, 1fr); }
 
     .mv-grid { grid-template-columns: 1fr 1fr; }
+
+    .steps { grid-template-columns: repeat(3, 1fr); }
 
     .footer-inner { flex-direction: row; justify-content: space-between; }
 }
